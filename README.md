@@ -25,6 +25,13 @@ a working core, a usable interface, tests, docs and an installer.
 | **[PoE Campaign Overlay](https://github.com/DeathlyHallow5/poe-campaign-overlay)** | In-game overlay for Path of Exile that tells you what to do next in the campaign and switches steps by itself by tailing the game log — no memory reading. Windows builds from CI. | Rust · Tauri · TypeScript |
 | **[ClipStudio](https://github.com/DeathlyHallow5/ClipStudio)** | Turns long videos into vertical Shorts/TikTok clips: finds the best moments (replay graph or transcript), word-by-word subtitles with Whisper, scheduled uploads. | Python · Whisper · FFmpeg |
 
+#### Project previews
+
+<p>
+  <a href="https://github.com/DeathlyHallow5/hacknation#интерфейс"><img src="https://raw.githubusercontent.com/DeathlyHallow5/hacknation/main/docs/screenshots/demo.gif" width="49%" alt="Attack Surface Intelligence demo: dashboard, asset inventory and network changes"></a>
+  <a href="https://github.com/DeathlyHallow5/SWOT#preview"><img src="https://raw.githubusercontent.com/DeathlyHallow5/SWOT/main/docs/screenshots/demo.gif" width="49%" alt="SWOT demo: dashboard, scan history and saved findings"></a>
+</p>
+
 <p>
   <img src="https://raw.githubusercontent.com/DeathlyHallow5/amber-rice/main/docs/screenshots/alttab.gif" width="49%" alt="Amber: Alt+Tab with live previews">
   <img src="https://raw.githubusercontent.com/DeathlyHallow5/ascii-requiem/main/media/phoenix.gif" width="49%" alt="ascii-requiem: phoenix">
