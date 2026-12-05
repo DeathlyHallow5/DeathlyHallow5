@@ -18,6 +18,13 @@ a working core, a usable interface, tests, docs and an installer.
 | **[DroneApp](https://github.com/DeathlyHallow5/DroneApp)** | 3D positioning of a drone in a 3×3×2 m cage from four ESP32-S3 cameras: detections over MQTT, triangulation in a C++ module, live 3D view in the browser. | C++ · Node.js · MQTT · Three.js |
 | **[ascii-requiem](https://github.com/DeathlyHallow5/ascii-requiem)** | Procedural ASCII animations — fire, a reaper, an eye, a phoenix — ~21 000 characters per frame, zero sprites, all vectorized numpy. | Python · numpy · pygame |
 
+#### In progress
+
+| Project | What it is | Tech |
+|---|---|---|
+| **[PoE Campaign Overlay](https://github.com/DeathlyHallow5/poe-campaign-overlay)** | In-game overlay for Path of Exile that tells you what to do next in the campaign and switches steps by itself by tailing the game log — no memory reading. Windows builds from CI. | Rust · Tauri · TypeScript |
+| **[ClipStudio](https://github.com/DeathlyHallow5/ClipStudio)** | Turns long videos into vertical Shorts/TikTok clips: finds the best moments (replay graph or transcript), word-by-word subtitles with Whisper, scheduled uploads. | Python · Whisper · FFmpeg |
+
 <p>
   <img src="https://raw.githubusercontent.com/DeathlyHallow5/amber-rice/main/docs/screenshots/alttab.gif" width="49%" alt="Amber: Alt+Tab with live previews">
   <img src="https://raw.githubusercontent.com/DeathlyHallow5/ascii-requiem/main/media/phoenix.gif" width="49%" alt="ascii-requiem: phoenix">
