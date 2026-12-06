@@ -25,7 +25,7 @@ scope-locked, rate-limited, with evidence attached to every finding.
 
 ### [Attack Surface Intelligence](https://github.com/DeathlyHallow5/hacknation) &nbsp;<sub>HackNation 2026 · team project</sub>
 
-<a href="https://github.com/DeathlyHallow5/hacknation"><img src="https://raw.githubusercontent.com/DeathlyHallow5/hacknation/HEAD/docs/screenshots/overview.webp" width="100%" alt="Attack Surface Intelligence: dashboard with an address-space map and changes since the last scan"></a>
+<a href="https://github.com/DeathlyHallow5/hacknation"><img src="https://raw.githubusercontent.com/DeathlyHallow5/hacknation/HEAD/docs/screenshots/demo.gif" width="100%" alt="Attack Surface Intelligence demo: dashboard, asset inventory and network changes"></a>
 
 Scheduled scanning of large networks with **change detection**: which hosts appeared, disappeared or
 changed version since the previous run, and which findings an analyst has already triaged.
@@ -34,13 +34,6 @@ changed version since the previous run, and which findings an analyst has alread
 - **A /18 in about 7 minutes**: ~16k addresses at 1 000 req/s. Pre-flight went from 158 s to 6 s.
 - **Fingerprints and custom signatures**: admin panels, exposed services, outdated versions. Each finding comes with its evidence and a confidence score.
 - **Scan diff, triage statuses, DefectDojo export**, and 7 end-to-end check suites.
-
-#### Project previews
-
-<p>
-  <a href="https://github.com/DeathlyHallow5/hacknation#интерфейс"><img src="https://raw.githubusercontent.com/DeathlyHallow5/hacknation/main/docs/screenshots/demo.gif" width="49%" alt="Attack Surface Intelligence demo: dashboard, asset inventory and network changes"></a>
-  <a href="https://github.com/DeathlyHallow5/SWOT#preview"><img src="https://raw.githubusercontent.com/DeathlyHallow5/SWOT/main/docs/screenshots/demo.gif" width="49%" alt="SWOT demo: dashboard, scan history and saved findings"></a>
-</p>
 
 <p>
   <img src="https://img.shields.io/badge/Rust-1d1913?style=flat-square&logo=rust" alt="Rust">
@@ -52,7 +45,7 @@ changed version since the previous run, and which findings an analyst has alread
 ### [SWOT](https://github.com/DeathlyHallow5/SWOT) &nbsp;<sub>Smart Website OSINT Tool · rewrite in progress</sub>
 
 <table><tr>
-<td width="55%"><a href="https://github.com/DeathlyHallow5/SWOT"><img src="https://raw.githubusercontent.com/DeathlyHallow5/SWOT/HEAD/docs/screenshots/overview.webp" alt="SWOT workspace overview"></a></td>
+<td width="55%"><a href="https://github.com/DeathlyHallow5/SWOT"><img src="https://raw.githubusercontent.com/DeathlyHallow5/SWOT/HEAD/docs/screenshots/demo.gif" alt="SWOT demo: dashboard, scan history and saved findings"></a></td>
 <td>
 
 OSINT and recon for a single website: subdomains, real IP behind a CDN, admin panels, leaks,
