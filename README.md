@@ -1,29 +1,26 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img src="assets/header-dark.svg" width="100%" alt="Dmitry, Web Penetration Tester">
+  <img src="assets/header-dark.svg" width="100%" alt="Dmytro, Web Penetration Tester">
 </picture>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/focus-web%20app%20pentesting-ffb347?style=flat-square&labelColor=1d1913" alt="Web app pentesting">
-  <img src="https://img.shields.io/badge/focus-attack%20surface%20recon-ffb347?style=flat-square&labelColor=1d1913" alt="Attack surface recon">
-  <img src="https://img.shields.io/badge/builds-security%20tooling-e8893a?style=flat-square&labelColor=1d1913" alt="Security tooling">
-  <img src="https://img.shields.io/badge/Rust-f4e8d6?style=flat-square&logo=rust&logoColor=1d1913" alt="Rust">
-  <img src="https://img.shields.io/badge/TypeScript-f4e8d6?style=flat-square&logo=typescript&logoColor=1d1913" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-f4e8d6?style=flat-square&logo=python&logoColor=1d1913" alt="Python">
-  <img src="https://img.shields.io/badge/Linux-f4e8d6?style=flat-square&logo=linux&logoColor=1d1913" alt="Linux">
+  <img src="https://img.shields.io/badge/cert-CEPT-ffb347?style=flat-square&labelColor=1d1913" alt="CEPT">
+  <img src="https://img.shields.io/badge/cert-CMWAPT-ffb347?style=flat-square&labelColor=1d1913" alt="CMWAPT">
+  <img src="https://img.shields.io/badge/HackNation%202026-Top%205%20finalist-e8893a?style=flat-square&labelColor=1d1913" alt="HackNation 2026 Top 5 finalist">
+  <img src="https://img.shields.io/badge/focus-web%20apps%20%C2%B7%20LLM%20%C2%B7%20ASM-f4e8d6?style=flat-square&labelColor=1d1913" alt="Focus: web apps, LLM security, attack surface">
 </p>
 
-<img src="assets/terminal.svg" width="100%" alt="whoami: web penetration tester. Focus: recon and attack surface, access control, auth and sessions, injection, misconfiguration.">
+<img src="assets/terminal.svg" width="100%" alt="whoami: web penetration tester, CEPT, CMWAPT. Focus: web apps (OWASP Top 10), adversarial AI and LLM testing, attack surface management and OSINT, reporting.">
 
-I test web applications and write the tools I wish I had while doing it. When a scanner can't answer
-*"what changed since last week?"* or *"is this host even in scope?"*, I build one that can:
-scope-locked, rate-limited, with evidence attached to every finding.
+I test web applications and LLM-powered apps, and I build the security tooling I use: the goal is always
+to turn messy recon into clear findings with evidence and a fix. When a scanner can't answer *"what changed since last week?"* or *"is this host even in scope?"*,
+I build one that can: scope-locked, rate-limited, with evidence attached to every finding.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 🛡️ Security tooling
 
-### [Attack Surface Intelligence](https://github.com/DeathlyHallow5/hacknation) &nbsp;<sub>HackNation 2026 · team project</sub>
+### [Attack Surface Intelligence](https://github.com/DeathlyHallow5/hacknation) &nbsp;<sub>HackNation 2026 · Top 5 finalist · team project</sub>
 
 <a href="https://github.com/DeathlyHallow5/hacknation"><img src="https://raw.githubusercontent.com/DeathlyHallow5/hacknation/HEAD/docs/screenshots/demo.gif" width="100%" alt="Attack Surface Intelligence demo: dashboard, asset inventory and network changes"></a>
 
@@ -59,7 +56,7 @@ I'm currently rewriting it as **one Rust binary** with a native scanner engine, 
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 🧰 Other things I've built
+## 🛠️ Other things I've built
 
 | | Project | What it is | Tech |
 |:-:|---|---|---|
@@ -76,6 +73,20 @@ I'm currently rewriting it as **one Rust binary** with a native scanner engine, 
 
 <img src="assets/divider.svg" width="100%" alt="">
 
+## 🧰 Toolbox
+
+| | |
+|---|---|
+| **Offensive** | <img src="https://img.shields.io/badge/Burp%20Suite-1d1913?style=flat-square&logo=burpsuite" alt="Burp Suite"> <img src="https://img.shields.io/badge/OWASP%20ZAP-1d1913?style=flat-square" alt="OWASP ZAP"> <img src="https://img.shields.io/badge/nmap-1d1913?style=flat-square" alt="nmap"> <img src="https://img.shields.io/badge/wafw00f-1d1913?style=flat-square" alt="wafw00f"> <img src="https://img.shields.io/badge/Collaborator%20%2F%20interactsh-1d1913?style=flat-square" alt="Collaborator / interactsh"> |
+| **ProjectDiscovery** | <img src="https://img.shields.io/badge/Nuclei-1d1913?style=flat-square" alt="Nuclei"> <img src="https://img.shields.io/badge/Subfinder-1d1913?style=flat-square" alt="Subfinder"> <img src="https://img.shields.io/badge/httpx-1d1913?style=flat-square" alt="httpx"> <img src="https://img.shields.io/badge/Katana-1d1913?style=flat-square" alt="Katana"> <img src="https://img.shields.io/badge/Naabu-1d1913?style=flat-square" alt="Naabu"> <img src="https://img.shields.io/badge/dnsx-1d1913?style=flat-square" alt="dnsx"> <img src="https://img.shields.io/badge/tlsx-1d1913?style=flat-square" alt="tlsx"> |
+| **Reporting** | <img src="https://img.shields.io/badge/DefectDojo-1d1913?style=flat-square" alt="DefectDojo"> &nbsp;Findings with evidence, risk and remediation guidance |
+| **Practice** | <img src="https://img.shields.io/badge/Hack%20The%20Box-1d1913?style=flat-square&logo=hackthebox" alt="Hack The Box"> reversing and crypto challenges |
+| **Build** | <img src="https://img.shields.io/badge/Rust-1d1913?style=flat-square&logo=rust" alt="Rust"> <img src="https://img.shields.io/badge/TypeScript-1d1913?style=flat-square&logo=typescript" alt="TypeScript"> <img src="https://img.shields.io/badge/Next.js-1d1913?style=flat-square&logo=nextdotjs" alt="Next.js"> <img src="https://img.shields.io/badge/React-1d1913?style=flat-square&logo=react" alt="React"> <img src="https://img.shields.io/badge/Python-1d1913?style=flat-square&logo=python" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-1d1913?style=flat-square&logo=fastapi" alt="FastAPI"> <img src="https://img.shields.io/badge/GTK4-1d1913?style=flat-square" alt="GTK4"> |
+| **Data & infra** | <img src="https://img.shields.io/badge/PostgreSQL-1d1913?style=flat-square&logo=postgresql" alt="PostgreSQL"> <img src="https://img.shields.io/badge/SQLite-1d1913?style=flat-square&logo=sqlite" alt="SQLite"> <img src="https://img.shields.io/badge/REST%20·%20SSE-1d1913?style=flat-square" alt="REST · SSE"> <img src="https://img.shields.io/badge/Docker-1d1913?style=flat-square&logo=docker" alt="Docker"> <img src="https://img.shields.io/badge/Arch%20Linux-1d1913?style=flat-square&logo=archlinux" alt="Arch Linux"> <img src="https://img.shields.io/badge/Bash-1d1913?style=flat-square&logo=gnubash" alt="Bash"> |
+| **Languages** | Ukrainian, Russian (native) · Polish (C1) · English (B2) |
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## 📊 By the numbers
 
 | | |
@@ -84,14 +95,15 @@ I'm currently rewriting it as **one Rust binary** with a native scanner engine, 
 | **158 s → 6 s** | hacknation pre-flight scope check after the rewrite |
 | **19.5k lines of Rust** | Amber: 8 crates, 9 desktop programs |
 | **19 scanners · 38 tests** | SWOT before the Rust rewrite |
-| **3 languages** | docs in English, Russian and Polish |
+| **2 certifications** | CEPT · CMWAPT |
+| **Top 5** | HackNation 2026 finalists |
 
 ## 🧭 Timeline
 
 ```text
 2026-06  DroneApp           ── camera triangulation, MQTT, C++
 2026-10  SWOT               ── took over an OSINT tool, rebuilt it on FastAPI + Next.js
-2026-11  HackNation 2026    ── Attack Surface Intelligence: Rust scanner + analyst dashboard
+2026-11  HackNation 2026    ── Top 5 finalist: Attack Surface Intelligence, Rust scanner + dashboard
 2026-12  Amber              ── a whole desktop environment in Rust/GTK4, open-sourced
 2026-12  SWOT → Rust        ── single-binary recon tool with an attack-surface graph  (now)
 ```
