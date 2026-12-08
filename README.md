@@ -39,18 +39,18 @@ changed version since the previous run, and which findings an analyst has alread
   <img src="https://img.shields.io/badge/Docker-1d1913?style=flat-square&logo=docker" alt="Docker">
 </p>
 
-### [SWOT](https://github.com/DeathlyHallow5/SWOT) &nbsp;<sub>Smart Website OSINT Tool · rewrite in progress</sub>
+### [SWOT](https://github.com/DeathlyHallow5/SWOT) &nbsp;<sub>Smart Website OSINT Tool · 3.0 alpha</sub>
 
 <table><tr>
-<td width="55%"><a href="https://github.com/DeathlyHallow5/SWOT"><img src="https://raw.githubusercontent.com/DeathlyHallow5/SWOT/HEAD/docs/screenshots/demo.gif" alt="SWOT demo: dashboard, scan history and saved findings"></a></td>
+<td width="55%"><a href="https://github.com/DeathlyHallow5/SWOT"><img src="assets/swot3-dashboard.gif" alt="SWOT 3.0 dashboard with demo data: overview and findings"></a></td>
 <td>
 
 OSINT and recon for a single website: subdomains, real IP behind a CDN, admin panels, leaks,
 technologies, subdomain takeover candidates.
 
-I'm currently rewriting it as **one Rust binary** with a native scanner engine, an
-**attack-surface graph**, scan diffs, HTML/PDF reports and optional API sources
-(Shodan, Censys, VirusTotal, SecurityTrails).
+SWOT 3.0 combines a Rust CLI with an embedded dashboard for assets, findings,
+evidence and changes between scans. The preview shows the overview and findings
+with demo data.
 
 </td></tr></table>
 
@@ -62,13 +62,13 @@ I'm currently rewriting it as **one Rust binary** with a native scanner engine, 
 |:-:|---|---|---|
 | 🟠 | **[Amber](https://github.com/DeathlyHallow5/amber-rice)** | A complete Hyprland desktop for Arch: launcher, Alt+Tab with live previews, control panel, notifications, shader wallpapers, lock and login screens. Nine native programs and an installer you can roll back. | Rust · GTK4 · Lua |
 | 🛰️ | **[DroneApp](https://github.com/DeathlyHallow5/DroneApp)** | 3D drone positioning from four ESP32-S3 cameras: MQTT detections, C++ triangulation, live Three.js view. | C++ · MQTT · Three.js |
-| 🔥 | **[ascii-requiem](https://github.com/DeathlyHallow5/ascii-requiem)** | Procedural ASCII animations, ~21 000 characters per frame with no sprites, all vectorized numpy. | Python · numpy |
+| 🔥 | **[ascii-requiem](https://github.com/DeathlyHallow5/ascii-requiem)** | Interactive ASCII studies, including a moonlit lotus pond, a lantern moth and a neon galaxy. | Python · NumPy · Pygame |
 | 🚧 | **[PoE Campaign Overlay](https://github.com/DeathlyHallow5/poe-campaign-overlay)** | Game overlay that follows your campaign progress by tailing the game log, with no memory reading. | Rust · Tauri · TS |
 | 🚧 | **[ClipStudio](https://github.com/DeathlyHallow5/ClipStudio)** | Long video → vertical clips: picks the best moments, adds Whisper word-by-word subtitles, schedules uploads. | Python · FFmpeg |
 
 <p>
   <img src="https://raw.githubusercontent.com/DeathlyHallow5/amber-rice/HEAD/docs/screenshots/alttab.gif" width="49%" alt="Amber: Alt+Tab with live previews">
-  <img src="https://raw.githubusercontent.com/DeathlyHallow5/ascii-requiem/HEAD/media/phoenix.gif" width="49%" alt="ascii-requiem: phoenix">
+  <a href="https://github.com/DeathlyHallow5/ascii-requiem"><img src="https://raw.githubusercontent.com/DeathlyHallow5/ascii-requiem/main/media/lotus.gif" width="49%" alt="ASCII Requiem: a stone skips across a moonlit lotus pond"></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
