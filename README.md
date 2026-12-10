@@ -39,20 +39,31 @@ changed version since the previous run, and which findings an analyst has alread
   <img src="https://img.shields.io/badge/Docker-1d1913?style=flat-square&logo=docker" alt="Docker">
 </p>
 
-### [SWOT](https://github.com/DeathlyHallow5/SWOT) &nbsp;<sub>Smart Website OSINT Tool · 3.0 alpha</sub>
+### [Adrenaline](https://github.com/DeathlyHallow5/adrenaline) &nbsp;<sub>attack-surface and vulnerability scanner · 1.0 alpha</sub>
 
 <table><tr>
-<td width="55%"><a href="https://github.com/DeathlyHallow5/SWOT"><img src="assets/swot3-dashboard.gif" alt="SWOT 3.0 dashboard with demo data: overview and findings"></a></td>
+<td width="55%"><a href="https://github.com/DeathlyHallow5/adrenaline"><img src="assets/adrenaline-dashboard.gif" alt="Adrenaline dashboard with demo data: overview and findings of an authenticated scan"></a></td>
 <td>
 
-OSINT and recon for a single website: subdomains, real IP behind a CDN, admin panels, leaks,
-technologies, subdomain takeover candidates.
+A single-binary scanner for websites and APIs, written from scratch in Rust after I took
+over the SWOT OSINT tool. Subdomains, DNS and TLS checks, security headers, exposed files,
+signatures for admin panels and debug endpoints, **known vulnerabilities of detected
+versions** from local OSV records.
 
-SWOT 3.0 combines a Rust CLI with an embedded dashboard for assets, findings,
-evidence and changes between scans. The preview shows the overview and findings
-with demo data.
+- **Authenticated crawl** with headers bound to one origin; secrets never reach snapshots, the database or reports.
+- **Scan diff and finding history** with stable rule ids: new, resolved or *not rechecked*, never a false "fixed".
+- **SARIF 2.1.0** (schema-validated) and **CycloneDX 1.6 with VEX** from manual triage; an HMAC-signed webhook for new findings.
+- Embedded Next.js dashboard in en/ru/pl, HTML reports, Docker image, CI coverage gate.
 
 </td></tr></table>
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-1d1913?style=flat-square&logo=rust" alt="Rust">
+  <img src="https://img.shields.io/badge/axum%20%C2%B7%20SQLite-1d1913?style=flat-square" alt="axum · SQLite">
+  <img src="https://img.shields.io/badge/Next.js-1d1913?style=flat-square&logo=nextdotjs" alt="Next.js">
+  <img src="https://img.shields.io/badge/SARIF%20%C2%B7%20CycloneDX-1d1913?style=flat-square" alt="SARIF · CycloneDX">
+  <img src="https://img.shields.io/badge/Docker-1d1913?style=flat-square&logo=docker" alt="Docker">
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -94,7 +105,7 @@ with demo data.
 | **~16k addresses / 7 min** | hacknation scan of a /18 at 1 000 req/s |
 | **158 s → 6 s** | hacknation pre-flight scope check after the rewrite |
 | **19.5k lines of Rust** | Amber: 8 crates, 9 desktop programs |
-| **19 scanners · 38 tests** | SWOT before the Rust rewrite |
+| **16 modules · 87 tests** | Adrenaline: 81 Rust tests and 6 end-to-end fixture scenarios |
 | **2 certifications** | CEPT · CMWAPT |
 | **Top 5** | HackNation 2026 finalists |
 
@@ -105,7 +116,7 @@ with demo data.
 2026-10  SWOT               ── took over an OSINT tool, rebuilt it on FastAPI + Next.js
 2026-11  HackNation 2026    ── Top 5 finalist: Attack Surface Intelligence, Rust scanner + dashboard
 2026-12  Amber              ── a whole desktop environment in Rust/GTK4, open-sourced
-2026-12  SWOT → Rust        ── single-binary recon tool with an attack-surface graph  (now)
+2026-12  Adrenaline         ── SWOT rewritten in Rust and renamed: OSV correlation, auth crawl, SARIF/CycloneDX  (now)
 ```
 
 <img src="assets/divider.svg" width="100%" alt="">
