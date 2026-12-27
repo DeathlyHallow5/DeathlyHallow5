@@ -69,6 +69,32 @@ versions** from local OSV records.
 
 ## 🛠️ Other things I've built
 
+### [Serotonin](https://github.com/DeathlyHallow5/serotonin) &nbsp;<sub>interview assistant for Windows · 0.7 · sibling of Adrenaline</sub>
+
+<table><tr>
+<td width="55%"><a href="https://github.com/DeathlyHallow5/serotonin"><img src="https://raw.githubusercontent.com/DeathlyHallow5/serotonin/HEAD/docs/screenshots/en/practice.gif" alt="Serotonin: a practice interview with invented data"></a></td>
+<td>
+
+Prepares you for a job interview and helps during a call. A fork of [Copilot by Magerko](https://github.com/Magerko/copilot) (MIT):
+the live answers come from the original, and I built the preparation and review around them.
+
+- **Practice interview** from the job description and your CV, with follow-up questions and a review.
+- **Cards from weak answers**, progress between interviews, a web pentesting profile.
+- **Speech stays on the computer** (whisper.cpp); answers from a local model or your own API key.
+- Interface in five languages, and an installer with checksum-verified updates.
+
+</td></tr></table>
+
+<p>
+  <img src="https://img.shields.io/badge/Electron-1d1913?style=flat-square&logo=electron" alt="Electron">
+  <img src="https://img.shields.io/badge/TypeScript-1d1913?style=flat-square&logo=typescript" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-1d1913?style=flat-square&logo=react" alt="React">
+  <img src="https://img.shields.io/badge/SQLite-1d1913?style=flat-square&logo=sqlite" alt="SQLite">
+  <img src="https://img.shields.io/badge/whisper.cpp-1d1913?style=flat-square" alt="whisper.cpp">
+</p>
+
+### More projects
+
 | | Project | What it is | Tech |
 |:-:|---|---|---|
 | 🟠 | **[Amber](https://github.com/DeathlyHallow5/amber-rice)** | A complete Hyprland desktop for Arch: launcher, Alt+Tab with live previews, control panel, notifications, shader wallpapers, lock and login screens. Nine native programs and an installer you can roll back. | Rust · GTK4 · Lua |
@@ -117,6 +143,7 @@ versions** from local OSV records.
 2026-11  HackNation 2026    ── Top 5 finalist: Attack Surface Intelligence, Rust scanner + dashboard
 2026-12  Amber              ── a whole desktop environment in Rust/GTK4, open-sourced
 2026-12  Adrenaline         ── SWOT rewritten in Rust and renamed: OSV correlation, auth crawl, SARIF/CycloneDX  (now)
+2026-12  Serotonin          ── interview assistant: practice, review, local speech recognition (fork of Copilot)
 ```
 
 <img src="assets/divider.svg" width="100%" alt="">
